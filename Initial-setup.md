@@ -4,6 +4,7 @@ The setup of NodeGuard in a production environment (_which is the default enviro
 ##  Superadmin account creation
 
 If there are no users in the database, everytime you log in the application you will be redirected to the setup superadmin view, as depicted below:
+
 <img width="480" alt="image" src="https://user-images.githubusercontent.com/53834183/209717540-4d64919a-bfd4-4593-a8ca-f59976e714d9.png">
 
 ## Internal wallet setup
@@ -13,6 +14,7 @@ Once you are logged in, you will need to set up the wallet depending if `ENABLE_
 
 ### Embedded signer
 If `ENABLE_REMOTE_SIGNER` is not set, then after you create your first superadmin, you will see this page only *once* (bear in mind that the seedphrase/mnemonic is in plain text on the db if you want to retrieve it).
+
 <img width="888" alt="image" src="https://user-images.githubusercontent.com/53834183/209716936-a1ed3c50-8554-4979-babe-0b9213ca945d.png">
 
 **Though the seedphrase is unencrypted and stored on the db, you should store it safely for disaster recovery, the internal wallet is a cosigner of all the multisig wallets created through NodeGuard and therefore it is key for recovery funds in the case that a multisig wallet losts one of its keys.**
