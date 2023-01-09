@@ -22,9 +22,9 @@ If `ENABLE_REMOTE_SIGNER` is not set, then after you create your first superadmi
 ### Remote signer
 If `ENABLE_REMOTE_SIGNER` is  set, then after you create your first superadmin, you will see this page only if the internal wallet of NodeGuard XPUB is not set, in this case, no seedphrase is stored for security reasons on the db.
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/53834183/209717703-0a02c84a-4bde-4cf9-84d3-66ffe8faeaa4.png">
+<img width="1367" alt="image" src="https://user-images.githubusercontent.com/53834183/211380999-97f4771a-c9c0-4af7-9ac9-d93969a9683b.png">
 
-The XPUB you will add here is expected to be generated in secure way outside of the scope of this application. This XPUB will allow for every multisig wallet created through NodeGuard to have this internal wallet as a one of the cosigners.
+The XPUB you will add here is expected to be generated in secure way outside of the scope of this application. This XPUB will allow for every multisig wallet created through NodeGuard to have this internal wallet as a one of the cosigners. The master fingerprint is also required to embed this information in all the PSBTs of the application required by NodeGuard remote signer.
 
 
 ## Renewing internal wallet in case of a security breach
