@@ -1,5 +1,12 @@
 # Initial Setup
+
+
+
 The setup of NodeGuard in a production environment (_which is the default environment for the official docker image of the project or when the environment variable is set as follows: `ASPNETCORE_ENVIRONMENT=Production`_) consists of two actions, (1) the superadmin creation and (2) the internal wallet setup.
+
+## LND Requirements
+
+You need at least 100K sats in LND's hot wallet to make channel openings, NodeGuard will try to sweep funds from this wallet every minute but only if a certain amount is superior to the environment variable "ANCHOR_CLOSINGS_MINIMUM_SATS" while maintaining this amount always in the hot wallet.
 
 ##  Superadmin account creation
 
